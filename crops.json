@@ -1,0 +1,229 @@
+{
+  "crops": [
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "emoji": "\uD83E\uDD55",
+      "cost": 2,
+      "value": 1,
+      "growTime": 37500,
+      "rarity": "common",
+      "unlockCondition": null,
+      "description": "Quick growing and reliable!"
+    },
+    {
+      "id": "corn",
+      "name": "Corn",
+      "emoji": "\uD83C\uDF3D",
+      "cost": 5,
+      "value": 5,
+      "growTime": 75000,
+      "rarity": "common",
+      "unlockCondition": null,
+      "description": "Golden kernels of profit!"
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "emoji": "\uD83C\uDF53",
+      "cost": 30,
+      "value": 25,
+      "growTime": 50000,
+      "rarity": "common",
+      "unlockCondition": {
+        "type": "day",
+        "target": 2
+      },
+      "description": "Sweet and profitable!"
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "emoji": "\uD83E\uDD6C",
+      "cost": 20,
+      "value": 20,
+      "growTime": 25000,
+      "rarity": "common",
+      "unlockCondition": null,
+      "description": "Crisp and refreshing!"
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "emoji": "\uD83C\uDF45",
+      "cost": 25,
+      "value": 22,
+      "growTime": 43750,
+      "rarity": "common",
+      "unlockCondition": {
+        "type": "day",
+        "target": 3
+      },
+      "description": "Juicy and versatile!"
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "emoji": "\uD83C\uDF3B",
+      "cost": 60,
+      "value": 50,
+      "growTime": 90000,
+      "rarity": "uncommon",
+      "unlockCondition": {
+        "type": "day",
+        "target": 4
+      },
+      "description": "Bright and cheerful profit!"
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "emoji": "\uD83E\uDED0",
+      "cost": 50,
+      "value": 45,
+      "growTime": 75000,
+      "rarity": "uncommon",
+      "unlockCondition": {
+        "type": "day",
+        "target": 5
+      },
+      "description": "Small but packed with flavor!"
+    },
+    {
+      "id": "raspberry",
+      "name": "Raspberry",
+      "emoji": "\uD83C\uDF52",
+      "cost": 55,
+      "value": 50,
+      "growTime": 82500,
+      "rarity": "uncommon",
+      "unlockCondition": {
+        "type": "totalCoins",
+        "target": 500
+      },
+      "description": "Tart and vibrant delight!"
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "emoji": "\uD83C\uDF83",
+      "cost": 150,
+      "value": 150,
+      "growTime": 300000,
+      "rarity": "rare",
+      "unlockCondition": {
+        "type": "totalCoins",
+        "target": 1000
+      },
+      "description": "Big investment, bigger returns!"
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon",
+      "emoji": "\uD83C\uDF49",
+      "cost": 120,
+      "value": 125,
+      "growTime": 200000,
+      "rarity": "rare",
+      "unlockCondition": {
+        "type": "totalMilk",
+        "target": 300
+      },
+      "description": "Juicy summer favorite!"
+    },
+    {
+      "id": "star_flower",
+      "name": "Star Flower",
+      "emoji": "\uD83C\uDF1F",
+      "cost": 350,
+      "value": 350,
+      "growTime": 450000,
+      "rarity": "epic",
+      "unlockCondition": {
+        "type": "totalMilk",
+        "target": 500
+      },
+      "description": "Blooms with cosmic energy!"
+    },
+    {
+      "id": "moonflower",
+      "name": "Moonflower",
+      "emoji": "\uD83C\uDF19",
+      "cost": 400,
+      "value": 400,
+      "growTime": 500000,
+      "rarity": "epic",
+      "unlockCondition": {
+        "type": "day",
+        "target": 10
+      },
+      "description": "Blooms under moonlight!"
+    },
+    {
+      "id": "crystal_fruit",
+      "name": "Crystal Fruit",
+      "emoji": "\uD83D\uDD2E",
+      "cost": 600,
+      "value": 600,
+      "growTime": 720000,
+      "rarity": "legendary",
+      "unlockCondition": {
+        "type": "perfectScores",
+        "target": 10
+      },
+      "description": "Crystallized perfection!"
+    },
+    {
+      "id": "golden_apple",
+      "name": "Golden Apple",
+      "emoji": "\uD83C\uDF4F",
+      "cost": 1500,
+      "value": 1000,
+      "growTime": 900000,
+      "rarity": "legendary",
+      "unlockCondition": {
+        "type": "perfectScores",
+        "target": 20
+      },
+      "description": "Legendary orchard treasure!"
+    },
+    {
+      "id": "cosmic_crop",
+      "name": "Cosmic Crop",
+      "emoji": "\u2728",
+      "cost": 0,
+      "value": 200,
+      "growTime": 30000,
+      "rarity": "cosmic",
+      "unlockCondition": null,
+      "eventOnly": "meteor_shower",
+      "description": "A gift from the stars!"
+    }
+  ],
+  "cropCategories": {
+    "common": {
+      "color": "#90EE90",
+      "borderColor": "#32CD32"
+    },
+    "uncommon": {
+      "color": "#87CEEB",
+      "borderColor": "#4169E1"
+    },
+    "rare": {
+      "color": "#DDA0DD",
+      "borderColor": "#8B008B"
+    },
+    "epic": {
+      "color": "#FFD700",
+      "borderColor": "#FF8C00"
+    },
+    "legendary": {
+      "color": "#FF69B4",
+      "borderColor": "#FF1493"
+    },
+    "cosmic": {
+      "color": "#B0E0E6",
+      "borderColor": "#5F9EA0"
+    }
+  }
+}

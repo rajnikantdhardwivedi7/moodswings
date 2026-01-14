@@ -1,0 +1,354 @@
+{
+  "cowData": [
+    {
+      "name": "Moozart",
+      "emoji": "\ud83d\udc04",
+      "gameType": "smooth",
+      "moodValue": 50,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Beethooven",
+      "emoji": "\ud83c\udfb8",
+      "gameType": "rock",
+      "moodValue": 50,
+      "unlockCondition": "achievement",
+      "unlockTarget": "carrot_conqueror",
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Taylor Swiss",
+      "emoji": "\ud83c\udfa4",
+      "gameType": "pitch",
+      "moodValue": 50,
+      "unlockCondition": "totalMilk",
+      "unlockTarget": 200,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "EminMoo",
+      "emoji": "\ud83c\udfce",
+      "gameType": "rapid",
+      "moodValue": 50,
+      "unlockCondition": "totalCoins",
+      "unlockTarget": 1000,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Cowba Marley",
+      "emoji": "\ud83e\uddd8",
+      "gameType": "slow",
+      "moodValue": 50,
+      "unlockCondition": "achievement",
+      "unlockTarget": "tomato_titan",
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Moolly Parton",
+      "emoji": "\ud83e\ude96",
+      "gameType": "battle",
+      "moodValue": 50,
+      "unlockCondition": "totalMilk",
+      "unlockTarget": 500,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Moo Jovi",
+      "emoji": "\u2728",
+      "gameType": "cosmic",
+      "moodValue": 50,
+      "unlockCondition": "achievement",
+      "unlockTarget": "strawberry_superstar",
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "DJ Cowled",
+      "emoji": "\ud83c\udfa7",
+      "gameType": "electronic",
+      "moodValue": 50,
+      "unlockCondition": "totalCoins",
+      "unlockTarget": 2000,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Lady MooMoo",
+      "emoji": "\ud83d\udc51",
+      "gameType": "pop",
+      "moodValue": 50,
+      "unlockCondition": "achievement",
+      "unlockTarget": "lettuce_legend",
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Bruno Moomars",
+      "emoji": "\ud83c\udfb7",
+      "gameType": "smooth",
+      "moodValue": 50,
+      "unlockCondition": "achievement",
+      "unlockTarget": "blueberry_boss",
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "B.B. Moo",
+      "emoji": "\ud83c\udfb5",
+      "gameType": "slow",
+      "moodValue": 50,
+      "unlockCondition": "totalMilk",
+      "unlockTarget": 600,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Moo-Tang Clan",
+      "emoji": "\ud83c\udfa7",
+      "gameType": "electronic",
+      "moodValue": 50,
+      "unlockCondition": "totalCoins",
+      "unlockTarget": 3000,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Moo Jammin",
+      "emoji": "\ud83c\udfb6",
+      "gameType": "pop",
+      "moodValue": 50,
+      "unlockCondition": "perfectScores",
+      "unlockTarget": 40,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Mootallica",
+      "emoji": "\ud83e\udd18",
+      "gameType": "rock",
+      "moodValue": 50,
+      "unlockCondition": "achievement",
+      "unlockTarget": "pumpkin_powerhouse",
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Johann Sebas-calf",
+      "emoji": "\ud83c\udfa9",
+      "gameType": "pitch",
+      "moodValue": 50,
+      "unlockCondition": "totalMilk",
+      "unlockTarget": 800,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Moo Dylan",
+      "emoji": "\ud83c\udfbb",
+      "gameType": "battle",
+      "moodValue": 50,
+      "unlockCondition": "totalCoins",
+      "unlockTarget": 4000,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Arethmoo Franklin",
+      "emoji": "\u2764\ufe0f",
+      "gameType": "cosmic",
+      "moodValue": 50,
+      "unlockCondition": "perfectScores",
+      "unlockTarget": 60,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Moo Vicious",
+      "emoji": "\u26a1",
+      "gameType": "rapid",
+      "moodValue": 50,
+      "unlockCondition": "achievement",
+      "unlockTarget": "watermelon_warrior",
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Cowrey Gibb",
+      "emoji": "\ud83d\udd7a",
+      "gameType": "electronic",
+      "moodValue": 50,
+      "unlockCondition": "totalMilk",
+      "unlockTarget": 1200,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    }
+  ],
+  "secretCows": [
+    {
+      "name": "Mooldplay",
+      "emoji": "\ud83c\udfc6",
+      "gameType": "cosmic",
+      "moodValue": 50,
+      "unlockCondition": "perfectScores",
+      "unlockTarget": 20,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Daft Mook",
+      "emoji": "\ud83e\udd16",
+      "gameType": "electronic",
+      "moodValue": 50,
+      "unlockCondition": "totalCoins",
+      "unlockTarget": 4000,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Prince Moo-sic",
+      "emoji": "\ud83e\udd84",
+      "gameType": "pop",
+      "moodValue": 50,
+      "unlockCondition": "totalMilk",
+      "unlockTarget": 1000,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Boo-vine Mercury",
+      "emoji": "\ud83d\udc7b",
+      "gameType": "slow",
+      "moodValue": 50,
+      "unlockCondition": "achievement",
+      "unlockTarget": "corn_king",
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Mootina Turner",
+      "emoji": "\u23f3",
+      "gameType": "rapid",
+      "moodValue": 50,
+      "unlockCondition": "perfectScores",
+      "unlockTarget": 50,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    },
+    {
+      "name": "Moo Bowie",
+      "emoji": "\ud83d\udc7d",
+      "gameType": "cosmic",
+      "moodValue": 50,
+      "unlockCondition": "totalMilk",
+      "unlockTarget": 2000,
+      "moods": [
+        "Happy",
+        "Calm",
+        "Sad",
+        "Angry"
+      ]
+    }
+  ]
+}

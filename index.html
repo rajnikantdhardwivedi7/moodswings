@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Moo-d Swings: Farmyard Follies</title>
+<link rel="stylesheet" href="styles.css?v=moo3.5">
+</head>
+<body>
+<div class="mobile-container"> 
+  <!-- Game Header -->
+  <div class="game-header">
+    <h1 class="game-title">&#x1F404; MOO-D SWINGS &#x1F404;</h1>
+    <div class="stats-bar">
+      <div class="stat"> <span class="stat-value" id="coins">100</span>
+        <div class="stat-label">&#x1F4B0; Coins</div>
+      </div>
+      <div class="stat"> <span class="stat-value" id="milk">0</span>
+        <div class="stat-label">&#x1F95B; Milk</div>
+      </div>
+      <div class="stat"> <span class="stat-value" id="happiness"></span>
+        <div class="stat-label">&#x1F60A; Mood</div>
+      </div>
+      <div class="stat"> <span class="stat-value" id="day">1</span>
+        <div class="stat-label">&#x1F4C5; Day</div>
+      </div>
+      <div class="stat"> <span class="stat-value" id="seasonDisplay"></span>
+        <div class="stat-label">&#x1F331; Season</div>
+      </div>
+      <div class="stat time-stat"> <span class="stat-value" id="timeDisplay"></span>
+        <div class="stat-label">&#x1F552; Time</div>
+      </div>
+    </div>
+    <div id="effectTimers" class="effect-timers"></div>
+  </div>
+  
+  <!-- Tab Navigation -->
+  <div class="main-content">
+    <div class="section-tabs">
+      <button class="tab-btn active" onclick="switchTab('cows')">&#x1F42E; COWS</button>
+      <button class="tab-btn" onclick="switchTab('farm')">&#x1F331; CROPS</button>
+      <button class="tab-btn" onclick="switchTab('shop')">&#x1F6D2; SHOP</button>
+      <button class="tab-btn" onclick="switchTab('stats')">&#x1F69C; FARM</button>
+    </div>
+    <div class="tab-content-wrapper"> 
+      <!-- Cows Tab -->
+      <div id="cowsTab" class="tab-content active">
+        <div class="cows-grid" id="cowsGrid"> 
+          <!-- Cows will be generated here --> 
+        </div>
+      </div>
+      
+      <!-- Farm Tab -->
+      <div id="farmTab" class="tab-content">
+        <div class="crops-section">
+          <h3 class="section-title section-title-brown">&#x1F33E; CROP FIELDS &#x1F33E;</h3>
+          <div class="crops-grid" id="cropsGrid"> 
+            <!-- Crops will be generated here --> 
+          </div>
+          <div class="plant-controls">
+            <!-- Crop buttons will be generated dynamically -->
+          </div>
+        </div>
+        <div class="action-buttons">
+          <button class="action-btn harvest" onclick="harvestAll()">&#x1F33E; HARVEST ALL</button>
+        </div>
+      </div>
+      
+      <!-- Shop Tab -->
+      <div id="shopTab" class="tab-content">
+        <div id="shopCategories" class="shop-categories">
+          <!-- Shop items will be generated dynamically -->
+        </div>
+      </div>
+      
+      <!-- Stats Tab -->
+      <div id="statsTab" class="tab-content">
+        <div id="bulletinBoard" class="bulletin-board">
+          <!-- Daily stats will be shown here -->
+        </div>
+        <div class="stats-chart-container">
+          <canvas id="statsChart"></canvas>
+        </div>
+        <div id="midnightStatus"></div>
+        <div class="achievements-container">
+          <h3 class="section-title section-title-blue">&#x1F3C6; ACHIEVEMENTS &#x1F3C6;</h3>
+          <div id="achievementsList"> 
+            <!-- Achievements will be displayed here --> 
+          </div>
+        </div>
+        <div class="save-system-container">
+          <h3 class="section-title section-title-green">&#x1F4BE; SAVE SYSTEM &#x1F4BE;</h3>
+          <div class="save-info-text">
+            Player ID: <span id="playerID" class="save-info-label"></span><br>
+            Last Saved: <span id="lastSaved" class="save-info-label">Never</span>
+          </div>
+          <div class="save-button-grid">
+            <button onclick="saveGameState(); showToast('Game saved!', 'success'); updateSaveInfo();" class="save-button save-button-save">&#x1F4BE; Save</button>
+            <button onclick="resetGameData()" class="save-button save-button-reset">&#x1F5D1;&#xFE0F; Reset</button>
+          </div>
+          <div class="save-help-text">
+            Auto-saves every 2 minutes and when you leave.
+          </div>
+        </div>
+        <div class="debug-container">
+          <h3 class="section-title section-title-purple">&#x1F527; DEBUG TOOLS &#x1F527;</h3>
+          <button onclick="debugUnlockSystem()" class="debug-button debug-button-pink">&#x1F50D; Check Unlock Status</button>
+          <button onclick="forceUnlockCheck()" class="debug-button debug-button-green">&#x1F513; Force Unlock Check</button>
+        </div>
+      </div>
+    </div>
+    <div class="next-day-bar">
+      <button class="action-btn" onclick="nextDay()">&#x2600;&#xFE0F; NEXT DAY</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Minigame Overlay -->
+<div class="minigame-overlay" id="minigameOverlay">
+  <div class="minigame-container">
+    <div class="minigame-header">
+      <h2 class="minigame-title" id="minigameTitle">Cow Challenge</h2>
+      <p class="minigame-instructions" id="minigameInstructions">Get ready to play!</p>
+      <div class="countdown-clock" id="countdownClock">15</div>
+    </div>
+    <div class="rhythm-game">
+      <div class="score-area container">
+        <div class="score-display">Score: <span id="currentScore">0</span></div>
+        <div class="score-display">Target: <span id="targetScore">100</span></div>
+      </div>
+      <div class="rhythm-bar" id="rhythmBar">
+        <div class="rhythm-marker"></div>
+      </div>
+    </div>
+    <div class="minigame-footer">
+      <div class="mobile-controls">
+        <button class="control-btn" id="tapBtn">&#x1F446;<br>TAP</button>
+      </div>
+      <button class="close-minigame" onclick="closeMinigame()">&#x274C; CLOSE</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Toast Messages -->
+<div class="toast-message" id="toastMessage"></div>
+<div class="achievement-popup" id="achievementPopup"></div>
+<div class="result-popup" id="minigameResultPopup"></div>
+<div class="meteor-overlay" id="meteorShowerOverlay"></div>
+<audio id="meteorSound" src="sounds/meteor.mp3" preload="auto"></audio>
+
+<script src="config.js?v=moo3.8"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="saveLoad.js?v=1.0"></script>
+<script src="scripts.js?v=moo3.7"></script>
+<script src="minigame.js?v=moo3.7"></script>
+<script src="debug.js?v=1.0"></script>
+</body>
+</html>
